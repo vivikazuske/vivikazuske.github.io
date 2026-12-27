@@ -16,14 +16,14 @@ Independent explorations in business automation, decision support and rapid prot
 
 | Project | Implemented functionality |
 | --- | --- |
-| Invoice Validator | Deterministic amount reconciliation and exception flagging |
-| Inventory Monitor | Expected versus counted quantities |
-| Smart Time Tracker | In-memory session capture and aggregation |
-| Campaign Metrics | ROAS and CPA calculations |
+| [Invoice Control](invoice-control/) | Invoice register, PO/amount matching, duplicate detection, human review and export |
+| [Inventory Control](inventory-control/) | Stock register, discrepancy and reorder alerts, adjustment notes and export |
+| [Project Time Studio](time-tracker/) | Editable timesheets, overlap checks, project allocation and CSV |
+| [Campaign Intelligence](campaign-intelligence/) | Multi-channel KPIs, diagnostics, budget reallocation scenario and export |
 
 ## Technology
 
-HTML, CSS and vanilla JavaScript. No build process or external API credentials required. Open `index.html` in a browser to explore the demos.
+HTML, CSS and vanilla JavaScript. No build process or external API credentials required. Open `index.html` in a browser to explore the demos. The four business workspaces share a browser-local implementation in `demo-assets/`.
 
 ## Scope and privacy
 
