@@ -2,7 +2,7 @@
 
 [Open interactive demo](https://vivikazuske.github.io/launch-engine/)
 
-Independent template-driven proof of concept for coordinated product launch workflows. Uses a fictional sample brief; no client assets, prompts, records or source code.
+Independent creative case study and template-driven proof of concept for coordinated product launch workflows. Includes two original AI-generated fictional campaign visuals; the moodboard depicts a concept film player, not a playable video. Uses a fictional sample brief; no client assets, prompts, records or source code.
 
 ## Architecture
 
@@ -14,7 +14,9 @@ Seven modules: Website, Email, PR, Social, Creative brief, Timeline, Review.
 
 Open `index.html` in a modern browser. No dependencies or API keys. Inputs and outputs are held in memory. Clipboard requires browser permission; export creates a local Markdown file.
 
-## Manual acceptance checks (not executed)
+## Browser logic checks and acceptance criteria
+
+The JavaScript was exercised in a local Node mock DOM: default generation, all seven tabs present, changed product, restricted-term warning, date-based timeline and the export handler passed. Full browser rendering and actual download still need verification.
 
 - Default brief produces seven modules and six ordered dates.
 - Changing brand or product updates the relevant outputs after generation.
@@ -25,7 +27,7 @@ Open `index.html` in a modern browser. No dependencies or API keys. Inputs and o
 
 ## Limitations
 
-No model calls, image generation, automated fact verification, asset upload or production publishing. Restricted-term checks are case-insensitive substring checks, not semantic compliance verification. Human approval is always required. Proposed production architecture: schema-constrained model outputs, approved asset retrieval, provenance tracking and approval queue.
+The public browser demo does not perform live model calls, image generation, automated fact verification, asset upload or production publishing. Restricted-term checks are case-insensitive substring checks, not semantic compliance verification. Human approval is always required. Proposed production architecture: schema-constrained model outputs, approved asset retrieval, provenance tracking and approval queue.
 
 ## Local full-stack implementation (v0.2)
 

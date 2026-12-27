@@ -9,7 +9,7 @@ Smart design lighting for design-conscious apartment residents. Sample product: 
 - Sage `#526254`, Linen `#E8E1D5`, Clay `#C9A989`, Ink `#262B28`.
 - System sans-serif, generous spacing, restrained typography.
 - Quiet geometry, warm light and natural surfaces.
-- Original SVG lamp illustration: conceptual, not photographic or a verified product design.
+- AI-generated concept photography and campaign moodboard: fictional, not photographs of a real product. The film preview and any illustrated specifications are concept mockups only.
 
 ## Voice and claims
 Minimal, grounded and human. Avoid superlatives, guarantees, and unverified sustainability, energy-saving or health claims. Do not invent pricing, certifications or performance measurements.
