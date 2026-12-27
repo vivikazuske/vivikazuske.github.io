@@ -26,3 +26,22 @@ Open `index.html` in a modern browser. No dependencies or API keys. Inputs and o
 ## Limitations
 
 No model calls, image generation, automated fact verification, asset upload or production publishing. Restricted-term checks are case-insensitive substring checks, not semantic compliance verification. Human approval is always required. Proposed production architecture: schema-constrained model outputs, approved asset retrieval, provenance tracking and approval queue.
+
+## Local full-stack implementation (v0.2)
+
+The `backend/` directory contains a FastAPI API, Pydantic input validation, deterministic planning and review modules, a browser frontend, and six pytest cases. The optional OpenAI Responses API adapter requests structured drafts; model outputs require human review. The static GitHub Pages demo remains independent.
+
+```sh
+cd launch-engine/backend
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pytest -q
+uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
+Open http://127.0.0.1:8000 for the local frontend, or `/docs` for the API schema. On Windows activate with `.venv\\Scripts\\activate`.
+
+Template mode needs no API key. To enable AI mode, set `OPENAI_API_KEY`, `OPENAI_MODEL` and a strong `LAUNCH_API_TOKEN` in the server process environment (the example file is documentation, not auto-loaded). Enter only the launch access token in the local UI. Never commit credentials. AI requests send the brief to the configured provider and can incur charges. Use synthetic data.
+
+Status: source implemented; tests and live provider calls have not been executed. Not deployed. This local reference implementation is not production hardened; a public deployment requires HTTPS, stronger authentication, rate limiting, spending limits, request size limits and monitoring. The modules are functions, not autonomous multi-agent orchestration. No image or video provider integration yet.
