@@ -8,6 +8,10 @@ Independent explorations in business automation, decision support and rapid prot
 
 [LUMORA / Product Launch Engine](https://vivikazuske.github.io/launch-engine/) — fictional brand case study, AI-generated campaign imagery, interactive launch workflow and [local Python backend source](launch-engine/backend/).
 
+## Featured project
+
+[Brand Brain](https://vivikazuske.github.io/brand-brain/) — content calendar, approval flow, feed preview, stats and brand rules in one app. Browser showcase with invented data, [source and explanation](brand-brain/).
+
 ## Interactive prototypes
 
 | Project | Implemented functionality |
